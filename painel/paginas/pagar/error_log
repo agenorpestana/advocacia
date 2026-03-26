@@ -1,0 +1,15 @@
+[12-May-2025 11:52:36 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php:35
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php(35): number_format('3.207.50', 2, ',', '.')
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php on line 35
+[12-May-2025 13:27:47 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php:35
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php(35): number_format('3.207.50', 2, ',', '.')
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php on line 35
+[14-Aug-2025 09:18:09 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php:35
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php(35): number_format('3.500.00', 2, ',', '.')
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/pagar/salvar.php on line 35

@@ -1,0 +1,25 @@
+# Dependências
+/vendor/
+/node_modules/
+
+# Uploads / arquivos gerados
+painel/images/
+/ uploads/
+/storage/
+/cache/
+/tmp/
+
+# Backup
+*.sql
+*.zip
+*.tar.gz
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Config
+.env

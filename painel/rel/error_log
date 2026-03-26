@@ -1,0 +1,409 @@
+[14-Apr-2025 15:48:22 America/Sao_Paulo] PHP Warning:  Undefined array key "texto" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 56
+[14-Apr-2025 15:48:22 America/Sao_Paulo] PHP Warning:  Undefined array key "cabecalho_form" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 57
+[14-Apr-2025 17:21:06 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[14-Apr-2025 17:21:06 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[14-Apr-2025 17:21:06 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[14-Apr-2025 17:21:06 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[14-Apr-2025 17:21:06 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[14-Apr-2025 17:21:06 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[16-Apr-2025 16:53:09 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[16-Apr-2025 16:53:09 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[16-Apr-2025 16:53:09 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[16-Apr-2025 16:53:09 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[16-Apr-2025 16:53:09 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[16-Apr-2025 16:53:09 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Undefined array key "data_inicio_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 5
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Undefined array key "data_final_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 6
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Undefined array key "usuario_filtro" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 7
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[16-Apr-2025 17:24:38 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[16-Apr-2025 17:24:48 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[22-Apr-2025 11:56:09 America/Sao_Paulo] PHP Warning:  Undefined array key "texto" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 56
+[22-Apr-2025 11:56:09 America/Sao_Paulo] PHP Warning:  Undefined array key "cabecalho_form" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 57
+[22-Apr-2025 16:53:27 America/Sao_Paulo] PHP Warning:  Undefined array key "texto" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 56
+[22-Apr-2025 16:53:27 America/Sao_Paulo] PHP Warning:  Undefined array key "cabecalho_form" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 57
+[22-Apr-2025 18:58:49 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[23-Apr-2025 13:53:42 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[23-Apr-2025 13:53:42 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[23-Apr-2025 13:53:42 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[23-Apr-2025 13:53:42 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[23-Apr-2025 13:53:42 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[23-Apr-2025 13:53:42 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 4
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 8
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 8
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 9
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 9
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 10
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 10
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 11
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 11
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 12
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 12
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 13
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 13
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 14
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 14
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 15
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 15
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 16
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 16
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 17
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 17
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_cliente in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 141
+[23-Apr-2025 14:00:04 America/Sao_Paulo] PHP Warning:  Undefined variable $tel_cliente in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 141
+[23-Apr-2025 14:13:45 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[23-Apr-2025 15:44:16 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[28-Apr-2025 09:10:34 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[28-Apr-2025 11:15:09 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[28-Apr-2025 11:15:09 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[28-Apr-2025 11:15:09 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[28-Apr-2025 11:15:09 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[28-Apr-2025 11:15:09 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[28-Apr-2025 11:15:09 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[28-Apr-2025 11:26:01 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[28-Apr-2025 13:30:34 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[28-Apr-2025 17:11:19 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[29-Apr-2025 14:45:38 America/Sao_Paulo] PHP Warning:  Undefined array key "texto" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 56
+[29-Apr-2025 14:45:38 America/Sao_Paulo] PHP Warning:  Undefined array key "cabecalho_form" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 57
+[29-Apr-2025 16:23:51 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[29-Apr-2025 16:55:50 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[29-Apr-2025 19:03:39 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[29-Apr-2025 19:03:39 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[29-Apr-2025 19:03:39 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[29-Apr-2025 19:03:39 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[29-Apr-2025 19:03:39 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[29-Apr-2025 19:03:39 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[30-Apr-2025 10:30:48 America/Sao_Paulo] PHP Warning:  Undefined array key "texto" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 56
+[30-Apr-2025 10:30:48 America/Sao_Paulo] PHP Warning:  Undefined array key "cabecalho_form" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 57
+[30-Apr-2025 11:37:56 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 4
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 8
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 8
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 9
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 9
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 10
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 10
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 11
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 11
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 12
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 12
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 13
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 13
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 14
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 14
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 15
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 15
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 16
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 16
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 17
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 17
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 18
+[30-Apr-2025 13:57:31 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo_pagar.php on line 18
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Undefined array key "data_inicio_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 5
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Undefined array key "data_final_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 6
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Undefined array key "usuario_filtro" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 7
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[30-Apr-2025 16:18:45 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[30-Apr-2025 16:49:03 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Undefined array key "data_inicio_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 5
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Undefined array key "data_final_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 6
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Undefined array key "usuario_filtro" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 7
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[01-May-2025 15:46:51 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Undefined array key "data_inicio_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 5
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Undefined array key "data_final_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 6
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Undefined array key "usuario_filtro" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 7
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[01-May-2025 15:47:41 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Undefined array key "data_inicio_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 5
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Undefined array key "data_final_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 6
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Undefined array key "usuario_filtro" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 7
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[01-May-2025 15:48:00 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[01-May-2025 15:59:23 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_contrato_class.php on line 4
+[01-May-2025 16:00:55 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_contrato_class.php on line 4
+[01-May-2025 16:00:55 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_contrato_class.php on line 4
+[01-May-2025 16:03:32 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[01-May-2025 16:03:32 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[01-May-2025 16:03:32 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[01-May-2025 16:03:32 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[01-May-2025 16:03:32 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[01-May-2025 16:03:32 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[02-May-2025 12:12:39 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[02-May-2025 12:12:39 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[02-May-2025 12:12:39 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[02-May-2025 12:12:39 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[02-May-2025 12:12:39 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[02-May-2025 12:12:39 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[02-May-2025 17:00:50 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[05-May-2025 13:15:06 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[05-May-2025 13:50:11 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[05-May-2025 13:50:11 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[05-May-2025 13:50:11 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[05-May-2025 13:50:11 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[05-May-2025 13:50:11 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[05-May-2025 13:50:11 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[05-May-2025 15:23:37 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[05-May-2025 16:51:25 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[06-May-2025 13:38:52 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[06-May-2025 13:38:52 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[06-May-2025 13:38:52 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 13:38:52 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 13:38:52 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 13:38:52 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[06-May-2025 14:44:19 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[06-May-2025 14:44:19 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[06-May-2025 14:44:19 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 14:44:19 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 14:44:19 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 14:44:19 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[06-May-2025 15:48:05 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[06-May-2025 15:55:40 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[06-May-2025 15:55:40 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[06-May-2025 15:55:40 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 15:55:40 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 15:55:40 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[06-May-2025 15:55:40 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[09-May-2025 06:34:52 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_contrato_class.php on line 4
+[12-May-2025 08:57:43 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_contrato_class.php on line 4
+[12-May-2025 08:58:25 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_contrato_class.php on line 4
+[12-May-2025 15:36:07 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[12-May-2025 16:12:10 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[12-May-2025 16:12:10 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[12-May-2025 16:12:10 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[12-May-2025 16:12:10 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[12-May-2025 16:12:10 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[12-May-2025 16:12:20 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[12-May-2025 16:12:20 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[12-May-2025 16:12:20 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[12-May-2025 16:12:20 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[12-May-2025 16:12:20 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[12-May-2025 16:12:20 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[13-May-2025 17:03:25 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[13-May-2025 17:03:25 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[13-May-2025 17:03:25 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[13-May-2025 17:03:25 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[13-May-2025 17:03:25 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[13-May-2025 17:03:25 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[14-May-2025 10:55:24 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[14-May-2025 13:34:13 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[15-May-2025 09:38:09 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[16-May-2025 09:03:10 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Undefined array key "data_inicio_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 5
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Undefined array key "data_final_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 6
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Undefined array key "usuario_filtro" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 7
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[19-May-2025 12:01:09 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[19-May-2025 14:51:01 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[20-May-2025 16:50:44 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[21-May-2025 16:21:20 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[26-May-2025 10:40:42 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[26-May-2025 14:58:25 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[27-May-2025 17:55:51 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[27-May-2025 18:47:07 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[28-May-2025 08:40:50 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[28-May-2025 08:46:37 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[28-May-2025 14:59:17 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[28-May-2025 15:06:17 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[28-May-2025 15:22:00 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[28-May-2025 15:40:22 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[28-May-2025 15:43:45 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Undefined array key "data_inicio_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 5
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Undefined array key "data_final_mes" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 6
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Undefined array key "usuario_filtro" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto_class.php on line 7
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 19
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 20
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[28-May-2025 16:04:30 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/ponto.php on line 21
+[28-May-2025 16:55:55 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[29-May-2025 10:05:28 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[29-May-2025 10:22:03 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[01-Jun-2025 19:28:55 America/Sao_Paulo] PHP Warning:  Undefined array key "texto" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 56
+[01-Jun-2025 19:28:55 America/Sao_Paulo] PHP Warning:  Undefined array key "cabecalho_form" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 57
+[01-Jun-2025 19:28:55 America/Sao_Paulo] PHP Warning:  Undefined array key "texto" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 56
+[01-Jun-2025 19:28:55 America/Sao_Paulo] PHP Warning:  Undefined array key "cabecalho_form" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 57
+[01-Jun-2025 19:28:55 America/Sao_Paulo] PHP Warning:  Undefined array key "texto" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 56
+[01-Jun-2025 19:28:55 America/Sao_Paulo] PHP Warning:  Undefined array key "cabecalho_form" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato_class.php on line 57
+[02-Jun-2025 13:49:40 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[02-Jun-2025 14:09:05 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[02-Jun-2025 14:10:27 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[02-Jun-2025 15:33:28 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[03-Jun-2025 11:14:17 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[03-Jun-2025 11:16:37 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[03-Jun-2025 15:04:55 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[03-Jun-2025 16:16:43 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[03-Jun-2025 16:25:26 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[04-Jun-2025 09:21:11 America/Fortaleza] PHP Warning:  Undefined variable $token_rel in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente.php on line 4
+[04-Jun-2025 09:41:04 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[04-Jun-2025 09:50:36 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[09-Jun-2025 10:49:22 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[09-Jun-2025 10:49:22 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[09-Jun-2025 10:49:22 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[09-Jun-2025 10:49:22 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[09-Jun-2025 10:49:22 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[09-Jun-2025 10:49:22 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[09-Jun-2025 11:23:36 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[09-Jun-2025 11:23:57 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 4
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 8
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 8
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 9
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 9
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 10
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 10
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 11
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 11
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 12
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 12
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 13
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 13
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 14
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 14
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 15
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 15
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 16
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 16
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 17
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 17
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_cliente in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 141
+[11-Jun-2025 17:15:25 America/Sao_Paulo] PHP Warning:  Undefined variable $tel_cliente in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/imp_recibo.php on line 141
+[11-Jun-2025 17:16:12 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php on line 4
+[11-Jun-2025 17:16:12 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 153
+[11-Jun-2025 17:16:12 America/Sao_Paulo] PHP Warning:  Undefined variable $nome_pessoa in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[11-Jun-2025 17:16:12 America/Sao_Paulo] PHP Warning:  Undefined variable $valorF in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[11-Jun-2025 17:16:12 America/Sao_Paulo] PHP Warning:  Undefined variable $valor_extenso1 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php on line 164
+[11-Jun-2025 17:16:12 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php:16
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php(16): number_format('', 2, '.', '.')
+#1 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta.php(164): valor_por_extenso('')
+#2 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/recibo_conta_class.php(9): include('/home2/kekaca97...')
+#3 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/funcoes/extenso.php on line 16
+[01-Oct-2025 13:37:20 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[01-Oct-2025 13:37:22 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[01-Oct-2025 13:37:22 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/entrevista_cliente_class.php on line 3
+[12-Nov-2025 17:17:36 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato.php on line 24
+[12-Nov-2025 17:17:36 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato.php on line 24
+[12-Nov-2025 17:18:51 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato.php on line 24
+[12-Nov-2025 17:18:51 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato.php on line 24
+[12-Nov-2025 17:18:55 America/Sao_Paulo] PHP Warning:  Undefined array key 0 in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato.php on line 24
+[12-Nov-2025 17:18:55 America/Sao_Paulo] PHP Warning:  Trying to access array offset on value of type null in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/contrato.php on line 24
+[02-Dec-2025 15:29:16 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3
+[02-Dec-2025 15:29:26 America/Sao_Paulo] PHP Warning:  Undefined array key "id" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/rel/detalhamento_processo_class.php on line 3

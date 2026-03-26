@@ -1,0 +1,188 @@
+[22-Apr-2025 16:35:31 America/Sao_Paulo] PHP Warning:  Undefined array key "tipo_servico" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 78
+[23-Apr-2025 13:53:03 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[28-Apr-2025 09:44:42 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:42 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:43 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:44 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:46 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:47 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:47 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:47 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:49 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:49 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:44:50 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:04 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:06 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:07 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:07 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:14 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:43 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:50 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:54 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 09:45:54 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[28-Apr-2025 11:13:56 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[29-Apr-2025 18:45:54 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:45:54 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:45:54 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:10 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:11 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:12 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:12 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:12 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:12 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:13 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:13 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:14 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:17 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:17 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:46:55 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:50:01 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[29-Apr-2025 18:51:03 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:03 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:04 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:17 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:18 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:19 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:19 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:19 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:23 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:26 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:28 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Apr-2025 18:51:36 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[01-May-2025 16:02:46 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[02-May-2025 11:55:47 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[02-May-2025 12:09:18 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[02-May-2025 12:12:02 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 13
+[05-May-2025 09:51:26 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[05-May-2025 09:51:26 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[05-May-2025 09:51:26 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[05-May-2025 10:16:19 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[05-May-2025 10:16:19 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[05-May-2025 10:16:19 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[05-May-2025 12:05:13 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:13 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:23 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:24 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:24 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:25 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:25 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:26 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:43 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:45 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:46 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:46 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:46 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:47 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:47 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:48 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:49 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:49 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:49 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:50 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:57 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:05:57 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:06:04 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:06:04 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[05-May-2025 12:18:08 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[05-May-2025 14:10:34 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[05-May-2025 14:29:16 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[05-May-2025 14:29:16 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[05-May-2025 14:29:16 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[06-May-2025 14:41:20 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:26 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:27 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:27 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:27 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:27 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:34 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:34 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:34 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:35 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * string in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php:7
+Stack trace:
+#0 /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/valor.php(66): require_once()
+#1 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[06-May-2025 14:41:52 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[12-May-2025 09:22:54 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 13
+[12-May-2025 15:34:30 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[12-May-2025 15:41:35 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[12-May-2025 15:41:35 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[12-May-2025 15:41:35 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[12-May-2025 15:45:10 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[12-May-2025 15:45:10 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[12-May-2025 15:45:10 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[12-May-2025 15:45:44 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[12-May-2025 15:45:44 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[12-May-2025 15:45:44 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[13-May-2025 17:08:21 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 197
+[13-May-2025 17:08:21 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 13
+[14-May-2025 12:00:49 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[14-May-2025 12:02:42 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 13
+[09-Jun-2025 10:45:39 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 7
+[11-Jun-2025 16:16:20 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 13
+[03-Jul-2025 10:58:32 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[03-Jul-2025 10:58:33 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[03-Jul-2025 10:58:33 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[03-Jul-2025 10:59:06 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[03-Jul-2025 10:59:07 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[03-Jul-2025 10:59:07 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[03-Jul-2025 10:59:11 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[03-Jul-2025 10:59:11 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[03-Jul-2025 10:59:12 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/criar_parcelas.php on line 57
+[29-Sep-2025 11:56:48 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 13
+[29-Sep-2025 14:51:14 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[29-Sep-2025 14:51:14 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[29-Sep-2025 14:51:14 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[29-Sep-2025 14:55:07 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[29-Sep-2025 14:55:07 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[29-Sep-2025 14:55:07 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[29-Sep-2025 15:01:36 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[29-Sep-2025 15:01:36 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[29-Sep-2025 15:01:36 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[26-Nov-2025 14:35:54 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[26-Nov-2025 14:35:54 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[26-Nov-2025 14:35:54 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101
+[03-Dec-2025 15:13:04 America/Sao_Paulo] PHP Warning:  A non-numeric value encountered in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/lancar_comissoes.php on line 13
+[17-Dec-2025 16:24:05 America/Sao_Paulo] PHP Warning:  Undefined array key "segredo_justica" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 83
+[17-Dec-2025 16:24:05 America/Sao_Paulo] PHP Warning:  Undefined array key "justica_gratuita" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 84
+[17-Dec-2025 16:24:05 America/Sao_Paulo] PHP Warning:  Undefined array key "estado_civil_contraria" in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/painel/paginas/abertura_contratos/salvar.php on line 101

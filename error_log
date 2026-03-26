@@ -1,0 +1,138 @@
+[08-Dec-2025 03:28:13 America/Fortaleza] PHP Warning:  Undefined global variable $coki in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/9mnvm58q.php(3) : eval()'d code(1) : eval()'d code(2) : eval()'d code on line 2
+[08-Dec-2025 03:28:13 America/Fortaleza] PHP Warning:  Undefined global variable $coki in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/9mnvm58q.php(3) : eval()'d code(1) : eval()'d code(2) : eval()'d code on line 2
+[08-Dec-2025 03:28:13 America/Fortaleza] PHP Fatal error:  Array and string offset access syntax with curly braces is no longer supported in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/9mnvm58q.php(3) : eval()'d code(1) : eval()'d code(2) : eval()'d code(2) : eval()'d code on line 1
+[09-Dec-2025 22:35:52 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 22:35:52 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:19:32 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:19:32 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:19:33 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:19:33 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:19:33 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:19:33 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:07 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:07 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:08 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:08 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:18 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:18 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:31 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:31 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:35 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:35 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:54 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:20:54 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:21:09 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:21:09 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:21:19 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:21:19 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:21:22 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[09-Dec-2025 23:21:22 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:40 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:40 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:40 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:40 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:44 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:44 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:48 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:48 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:48 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:48 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:48 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:48 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:54 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:54 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:55 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:55 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:56 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:56 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:57 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:37:57 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:39:08 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:39:08 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:44:30 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:44:30 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:44:32 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:44:32 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:54:27 PRC] PHP Warning:  require_once(conexao.php): Failed to open stream: No such file or directory in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
+[10-Dec-2025 03:54:27 PRC] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/kekaca97/wfadvocaciaeconsultoria.com.br/index.php on line 3
