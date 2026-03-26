@@ -1,6 +1,17 @@
 <?php 
 require_once("data_formatada.php");
 
+$logo_relatorio = !empty($logo_rel) ? $logo_rel : 'logo.jpg';
+$caminho_logo_relatorio = realpath(__DIR__ . '/../../img/' . $logo_relatorio);
+$src_logo_relatorio = $caminho_logo_relatorio && file_exists($caminho_logo_relatorio)
+	? 'file://' . $caminho_logo_relatorio
+	: $url_sistema . 'img/' . $logo_relatorio;
+
+$marca_dagua_relatorio = 'logo.jpg';
+$caminho_marca_dagua_relatorio = realpath(__DIR__ . '/../../img/' . $marca_dagua_relatorio);
+$src_marca_dagua_relatorio = $caminho_marca_dagua_relatorio && file_exists($caminho_marca_dagua_relatorio)
+	? 'file://' . $caminho_marca_dagua_relatorio
+	: $url_sistema . 'img/' . $marca_dagua_relatorio;
 
 if($token_rel != 'A5030'){
 echo '<script>window.location="../../"</script>';
@@ -209,7 +220,7 @@ body {font-family: 'Tw Cen MT', sans-serif;}
 
 if($marca_dagua == 'Sim'){ ?>
 
-<img class="marca" src="<?php echo $url_sistema ?>img/logo.jpg">	
+<img class="marca" src="<?php echo $src_marca_dagua_relatorio ?>">	
 
 <?php } ?>
 
@@ -229,7 +240,7 @@ if($marca_dagua == 'Sim'){ ?>
 
 				<td style="border: 1px; solid #000; width: 40%; text-align: left;">
 
-					<img style="margin-top: 7px; margin-left: 7px;" id="imag" src="<?php echo $url_sistema ?>img/logo.jpg" width="130px">
+					<img style="margin-top: 7px; margin-left: 7px;" id="imag" src="<?php echo $src_logo_relatorio ?>" width="130px">
 
 				</td>
 
